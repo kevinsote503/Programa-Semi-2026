@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+bin/
+obj/
+coverage/
+.vs/
+.DS_Store
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.env*
+!.env.example
